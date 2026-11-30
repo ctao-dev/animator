@@ -6,20 +6,6 @@ A browser app for drawings written as code. The page has an editor on the left a
 
 The program can be accessed through [https://ctao-dev.github.io/animator/](https://ctao-dev.github.io/animator/).
 
-From this directory:
-
-```
-gleam dev
-```
-
-Open the address it prints. This copy is usually [http://localhost:8000](http://localhost:8000).
-
-```
-gleam test
-```
-
-runs the tests.
-
 ## A drawing
 
 Every drawing is a Gleam program whose main function is
