@@ -4,6 +4,8 @@ A browser app for drawings written as code. The page has an editor on the left a
 
 ## Run
 
+The program can be accessed through [https://ctao-dev.github.io/animator/](https://ctao-dev.github.io/animator/).
+
 From this directory:
 
 ```
